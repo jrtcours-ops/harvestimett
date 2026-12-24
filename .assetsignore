@@ -1,0 +1,9 @@
+.git
+.github
+.wrangler
+.assetsignore
+node_modules
+wrangler.jsonc
+LISEZ-MOI.txt
+package.json
+package-lock.json
