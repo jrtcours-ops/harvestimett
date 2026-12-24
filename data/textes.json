@@ -1,0 +1,65 @@
+[
+ {
+  "id": "rencontre-critique",
+  "titre": "Rencontre critique",
+  "categorie": "Pièce de théâtre · 3 actes",
+  "resume": "Tiré de l’histoire de la femme samaritaine (Jean 4). Rébecca, rejetée de tous, rencontre Jésus au puits et sa vie bascule. Le village se repent, puis l’épreuve de la persécution vient éprouver la foi. Un appel final : se mettre en règle avec Dieu avant qu’il soit trop tard.",
+  "pdf": "textes/rencontre-critique.pdf",
+  "statut": "disponible",
+  "annee": "2005",
+  "categorie_en": "Stage play · 3 acts · text in French",
+  "resume_en": "Based on the story of the Samaritan woman (John 4). Rebecca, rejected by everyone, meets Jesus at the well and her life is turned around. The village repents, then persecution tests their faith. A final call: make things right with God before it is too late."
+ },
+ {
+  "id": "piegee",
+  "titre": "Piégée",
+  "categorie": "Pièce de théâtre · 2006",
+  "resume": "Sophie, étudiante endettée et prise dans le piège de ses relations, s’attache à Martin, lié à une secte occulte, malgré les avertissements de Ndjock, étudiant né de nouveau. Devant la mort qui frappe autour d’elle, elle se tourne vers Jésus et trouve pardon et délivrance.",
+  "pdf": "textes/piegee.pdf",
+  "statut": "disponible",
+  "annee": "2006",
+  "categorie_en": "Stage play · 2006 · text in French",
+  "resume_en": "Sophie, a student in debt and caught in a web of relationships, becomes attached to Martin, who is tied to an occult sect, despite warnings from Ndjock, a born-again student. Facing death all around her, she turns to Jesus and finds forgiveness and deliverance."
+ },
+ {
+  "id": "le-rocher-du-sang",
+  "titre": "Le Rocher du sang",
+  "categorie": "Conte allégorique dramatique",
+  "resume": "Au royaume de Balloni, un peuple séduit par l’accusateur Tanas plonge dans la piscine interdite et se retrouve couvert de lèpre. Pour le sauver, le fils du roi accepte de donner son sang. Un conte sur le péché, la croix et la grâce.",
+  "pdf": "textes/le-rocher-du-sang.pdf",
+  "statut": "disponible",
+  "categorie_en": "Dramatic allegory · text in French",
+  "resume_en": "In the kingdom of Balloni, a people seduced by the accuser Tanas plunge into the forbidden pool and are covered with leprosy. To save them, the king’s son agrees to give his blood. A tale about sin, the cross and grace."
+ },
+ {
+  "id": "the-crusaders",
+  "titre": "The Crusaders",
+  "categorie": "Pièce de théâtre · en anglais",
+  "resume": "Cinq jeunes d’une église, les « Crusaders », ignorent les avertissements de leur pasteur et courent après le monde : jeu, vol, marabout, mensonge. Cinq ans plus tard, les conséquences sont lourdes. Une pièce sur le prix de l’amour du monde.",
+  "pdf": "textes/the-crusaders.pdf",
+  "statut": "disponible",
+  "annee": "2007",
+  "categorie_en": "Stage play · in English",
+  "resume_en": "Five young people from a church, the “Crusaders”, ignore their pastor’s warnings and chase after the world: gambling, theft, witch doctors, lies. Five years later, the consequences are heavy. A play about the price of loving the world."
+ },
+ {
+  "id": "m-de-grando",
+  "titre": "M. De Grando",
+  "categorie": "Pièce de théâtre",
+  "resume": "Texte bientôt en ligne.",
+  "pdf": "textes/m-de-grando.pdf",
+  "statut": "bientot",
+  "categorie_en": "Stage play",
+  "resume_en": "Text coming soon."
+ },
+ {
+  "id": "les-fous-du-trottoir",
+  "titre": "Les Fous du trottoir",
+  "categorie": "Pièce de théâtre",
+  "resume": "Pièce commencée, en cours d’écriture.",
+  "pdf": "",
+  "statut": "en-cours",
+  "categorie_en": "Stage play",
+  "resume_en": "A play in progress, still being written."
+ }
+]

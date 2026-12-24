@@ -1,0 +1,5 @@
+TEXTES DES PIÈCES (PDF)
+Déjà en place : rencontre-critique.pdf, piegee.pdf, le-rocher-du-sang.pdf, the-crusaders.pdf
+En attente   : m-de-grando.pdf (texte non encore reçu ; la fiche affiche « Texte bientôt disponible »).
+Pour ajouter un texte : déposez le PDF ici avec le nom attendu, il apparaît tout seul sur le site.
+Les résumés se modifient dans data/textes.json.

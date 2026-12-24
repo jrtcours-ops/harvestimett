@@ -1,0 +1,65 @@
+[
+ {
+  "id": "bienvenue",
+  "date": "2026-12-19",
+  "type": "actu",
+  "etiquette": "Annonce",
+  "etiquette_en": "News",
+  "titre": "Le site de HTMP ouvre ses portes",
+  "titre_en": "The HTMP website is open",
+  "resume": "Découvrez le ministère, son histoire, ses textes à télécharger et son application B-Zachs.",
+  "resume_en": "Discover the ministry, its history, the plays you can download and the B-Zachs app.",
+  "corps": [
+   "Bienvenue sur le site de Harvestime Media and Performance (HTMP), anciennement Harvestime Theatre Team (HTT).",
+   "Vous y trouverez la vision du ministère, son histoire depuis 2005, les textes de nos pièces à télécharger en PDF, et B-Zachs, l’application de compte rendu qui soutient nos activités.",
+   "Revenez régulièrement : nous y publierons les nouvelles de la formation, des spectacles et des films à venir."
+  ],
+  "corps_en": [
+   "Welcome to the website of Harvestime Media and Performance (HTMP), formerly Harvestime Theatre Team (HTT).",
+   "Here you will find the vision of the ministry, its history since 2005, the texts of our plays to download as PDFs, and B-Zachs, the daily-report app that supports our work.",
+   "Come back often: we will post news of the training, performances and films to come."
+  ]
+ },
+ {
+  "id": "formation-janvier-2027",
+  "date": "2026-12-18",
+  "type": "actu",
+  "etiquette": "Formation",
+  "etiquette_en": "Training",
+  "titre": "Formation dès le 6 janvier 2027",
+  "titre_en": "Training starts on 6 January 2027",
+  "resume": "Douze semaines de formation artistique et spirituelle préparent la relance du ministère.",
+  "resume_en": "Twelve weeks of artistic and spiritual training prepare the relaunch of the ministry.",
+  "corps": [
+   "Le projet de relance commence par une formation de 12 semaines, à partir du 6 janvier 2027.",
+   "Elle comprend les bases du théâtre (jeu, voix, expression corporelle, écriture, technique) et un affermissement spirituel : conversion, consécration et marche en nouveauté de vie.",
+   "Le démarrage effectif des activités est prévu à partir du 1er mai 2027. Pour vous inscrire, rendez-vous sur la page « Formation »."
+  ],
+  "corps_en": [
+   "The relaunch begins with a 12-week training course starting on 6 January 2027.",
+   "It covers the basics of theatre (acting, voice, body expression, writing, technical work) and spiritual strengthening: conversion, consecration and walking in newness of life.",
+   "Activities are due to start in earnest from 1 May 2027. To register, go to the “Training” page."
+  ]
+ },
+ {
+  "id": "promo-bzachs",
+  "date": "2026-12-17",
+  "type": "actu",
+  "etiquette": "B-Zachs",
+  "etiquette_en": "B-Zachs",
+  "titre": "B-Zachs : promotion de janvier et février 2027",
+  "titre_en": "B-Zachs: January and February 2027 promotion",
+  "resume": "Licences Premium à 1 250, 3 500 et 7 500 FCFA pendant les deux premiers mois de 2027.",
+  "resume_en": "Premium licences at 1,250, 3,500 and 7,500 FCFA during the first two months of 2027.",
+  "corps": [
+   "Pendant les mois de janvier et février 2027, les licences Premium de B-Zachs sont proposées à 1 250 FCFA (1 an), 3 500 FCFA (3 ans) et 7 500 FCFA (à vie).",
+   "À partir du 1er mars 2027, les tarifs deviennent 2 500, 5 200 et 10 450 FCFA, soit 4, 8 et 16 euros.",
+   "Une clé fonctionne sur deux appareils. Chaque licence soutient l’évangélisation par le théâtre et le cinéma."
+  ],
+  "corps_en": [
+   "During January and February 2027, B-Zachs Premium licences are offered at 1,250 FCFA (1 year), 3,500 FCFA (3 years) and 7,500 FCFA (lifetime).",
+   "From 1 March 2027 the prices become 2,500, 5,200 and 10,450 FCFA, that is 4, 8 and 16 euros.",
+   "One key works on two devices. Every licence supports evangelism through theatre and film."
+  ]
+ }
+]

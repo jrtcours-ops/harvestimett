@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2027-01-01",
+  "fin": "2027-02-28",
+  "type": "B-Zachs",
+  "type_en": "B-Zachs",
+  "titre": "Promotion B-Zachs",
+  "titre_en": "B-Zachs promotion",
+  "lieu": "",
+  "desc": "Licences Premium à 1 250 / 3 500 / 7 500 FCFA (1 an / 3 ans / à vie).",
+  "desc_en": "Premium licences at 1,250 / 3,500 / 7,500 FCFA (1 year / 3 years / lifetime).",
+  "noNext": true
+ },
+ {
+  "date": "2027-01-06",
+  "type": "Formation",
+  "type_en": "Training",
+  "titre": "Début de la formation (12 semaines)",
+  "titre_en": "Start of the 12-week training",
+  "lieu": "Bertoua",
+  "lieu_en": "Bertoua",
+  "desc": "Bases du théâtre (jeu, voix, expression corporelle, écriture, technique) et affermissement spirituel.",
+  "desc_en": "Basics of theatre (acting, voice, body expression, writing, technical work) and spiritual strengthening."
+ },
+ {
+  "date": "2027-05-01",
+  "type": "Ministère",
+  "type_en": "Ministry",
+  "titre": "Démarrage effectif et premiers ministères",
+  "titre_en": "Official start and first ministries",
+  "lieu": "",
+  "desc": "Premiers ministères rendus, puis production régulière de sketches et de films.",
+  "desc_en": "First ministries delivered, then regular production of sketches and films."
+ }
+]

@@ -1,0 +1,28 @@
+SITE DE HARVESTIME MEDIA AND PERFORMANCE (HTMP)
+================================================
+
+Ce dossier est le site complet. Il se téléverse tel quel sur GitHub (pages publiques).
+Rien de secret ne doit s'y trouver : pas de mot de passe, pas de clé.
+
+COMMENT MODIFIER LE SITE SANS PASSER PAR CLAUDE
+-----------------------------------------------
+Sur GitHub : ouvrez le fichier, cliquez sur le crayon, modifiez, puis « Commit changes ».
+Le site se met à jour en quelques minutes. Respectez les guillemets " et les virgules.
+
+  data/blog.json        Actualités et « Réflexions et messages ».
+                        "type" : "actu" (Actualités) ou "reflexion" (Réflexions et messages).
+                        Champs terminés par _en = version anglaise (facultatifs).
+  data/calendrier.json  Les dates du calendrier (page Calendrier et bandeau de l'accueil).
+                        "date" et "fin" au format AAAA-MM-JJ.
+  data/galerie.json     Les photos des albums. "album" = le nom de l'album.
+  data/pionniers.json   La liste des pionniers ("rip": true pour ceux qui sont partis).
+  data/memoire.json     La page « En mémoire ».
+  data/textes.json      Les pièces et leurs résumés.
+  textes/               Les PDF des pièces (m-de-grando.pdf s'affichera tout seul).
+  img/galerie/          Les photos (déposez-les avec « Add file > Upload files »).
+  config.js             L'adresse du service en ligne (Cloudflare) qui reçoit les formulaires.
+
+LES TEXTES DES PAGES (accueil, ministère, histoire...) sont fabriqués par Claude :
+demandez-lui la modification, il renvoie un nouveau dossier.
+
+LES VERSIONS : le français est à la racine, l'anglais est dans le dossier « en ».

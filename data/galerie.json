@@ -1,0 +1,42 @@
+[
+ {
+  "src": "img/galerie/equipe.jpg",
+  "album": "L'équipe",
+  "albumTitre": "L'équipe",
+  "albumTitre_en": "The team",
+  "legende": "Une partie de l’équipe de HTT.",
+  "legende_en": "Part of the HTT team."
+ },
+ {
+  "src": "img/galerie/scene.jpg",
+  "album": "Sur scène",
+  "albumTitre": "Sur scène",
+  "albumTitre_en": "On stage",
+  "legende": "Une représentation de HTT.",
+  "legende_en": "A HTT performance."
+ },
+ {
+  "src": "img/galerie/fete-1.jpg",
+  "album": "Fêtes de l'équipe",
+  "albumTitre": "Fêtes de l'équipe",
+  "albumTitre_en": "Team celebrations",
+  "legende": "Fête de l’équipe HTT.",
+  "legende_en": "HTT team celebration."
+ },
+ {
+  "src": "img/galerie/fete-2.jpg",
+  "album": "Fêtes de l'équipe",
+  "albumTitre": "Fêtes de l'équipe",
+  "albumTitre_en": "Team celebrations",
+  "legende": "Fête de l’équipe HTT.",
+  "legende_en": "HTT team celebration."
+ },
+ {
+  "src": "img/galerie/fete-3.jpg",
+  "album": "Fêtes de l'équipe",
+  "albumTitre": "Fêtes de l'équipe",
+  "albumTitre_en": "Team celebrations",
+  "legende": "Fête de l’équipe HTT.",
+  "legende_en": "HTT team celebration."
+ }
+]
