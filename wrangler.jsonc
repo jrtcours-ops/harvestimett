@@ -1,0 +1,9 @@
+{
+  // Réglage Cloudflare du site de Harvestime : ne pas modifier ni supprimer.
+  "name": "harvestimett",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}

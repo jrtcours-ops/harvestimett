@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://harvestimett.jrtcours.workers.dev/sitemap.xml

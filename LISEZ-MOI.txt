@@ -1,7 +1,9 @@
 SITE DE HARVESTIME MEDIA AND PERFORMANCE (HTMP)
 ================================================
 
-Ce dossier est le site complet. Il se téléverse tel quel sur GitHub (pages publiques).
+Ce dossier est le site complet. Il est rangé sur GitHub (dépôt public) et affiché par Cloudflare :
+https://harvestimett.jrtcours.workers.dev/
+Ne supprimez pas wrangler.jsonc ni .assetsignore : ils servent à la mise en ligne.
 Rien de secret ne doit s'y trouver : pas de mot de passe, pas de clé.
 
 COMMENT MODIFIER LE SITE SANS PASSER PAR CLAUDE
