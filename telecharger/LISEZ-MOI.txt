@@ -1,0 +1,3 @@
+Déposez ici l'application Android, sous le nom exact :  B-Zachs.apk
+(25 Mo au maximum). Les boutons « Télécharger pour Android » du site la proposeront automatiquement.
+Pour une nouvelle version, déposez le nouveau fichier sous le même nom : il remplace l'ancien.

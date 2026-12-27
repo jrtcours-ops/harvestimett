@@ -92,4 +92,7 @@ if(CA||NX)load('data/calendrier.json').then(function(list){
 var MB=$('[data-mesfiches]');
 if(MB){var a=[];try{a=JSON.parse(localStorage.getItem('htmp-fiches')||'[]')}catch(e){}
  MB.innerHTML=a.length?a.map(function(x){return '<div class="dl"><div class="pdf">'+(x.type==='adhesion'?T('ADH','FORM'):'FORM')+'</div><div><h3>'+esc(x.nom||'')+'</h3><small>'+esc(x.numero)+' · '+esc(x.date)+'</small></div><a class="btn navy" href="'+'fiche.html?id='+encodeURIComponent(x.id)+'&t='+encodeURIComponent(x.t)+'">'+T('Rouvrir','Reopen')+'</a></div>'}).join(''):'<p class="muted">'+T('Aucune fiche enregistrée sur cet appareil.','No form saved on this device.')+'</p>'}
+/* B-Zachs Android : si telecharger/B-Zachs.apk est présent sur ce site, les boutons le proposent directement (plus rapide et plus sûr que GitHub au Cameroun) */
+var AP=$$('[data-apk]');
+if(AP.length&&location.protocol!=='file:')fetch(ROOT+'telecharger/B-Zachs.apk',{method:'HEAD'}).then(function(r){if(r.ok&&!/text\/html/.test(r.headers.get('content-type')||''))AP.forEach(function(a){a.href=ROOT+'telecharger/B-Zachs.apk';a.setAttribute('download','B-Zachs.apk')})}).catch(function(){});
 })();

@@ -291,3 +291,5 @@ body.fiche header.top{position:static}
 @media(max-width:700px){.sheet .flogo{position:static;display:block;margin:0 auto 6px}}
 @media print{.sheet .flogo{position:absolute;margin:0}}
 .hero h1{line-height:1.2}.brand .lg img{width:32px}
+.phead .btn.ghost{border:2px solid currentColor;background:transparent;color:inherit}.dlnote{margin-top:14px;font-size:.98rem;opacity:.85}
+.phead h1{line-height:1.14}
