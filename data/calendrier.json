@@ -12,24 +12,72 @@
   "noNext": true
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-02-13",
   "type": "Formation",
   "type_en": "Training",
-  "titre": "Début de la formation (12 semaines)",
-  "titre_en": "Start of the 12-week training",
+  "titre": "Début de la formation (12 semaines, puis 3 semaines de stage)",
+  "titre_en": "Start of the training (12 weeks, then a 3-week internship)",
   "lieu": "Bertoua",
   "lieu_en": "Bertoua",
   "desc": "Bases du théâtre (jeu, voix, expression corporelle, écriture, technique) et affermissement spirituel.",
   "desc_en": "Basics of theatre (acting, voice, body expression, writing, technical work) and spiritual strengthening."
  },
  {
-  "date": "2027-05-01",
-  "type": "Ministère",
-  "type_en": "Ministry",
-  "titre": "Démarrage effectif et premiers ministères",
-  "titre_en": "Official start and first ministries",
+  "date": "2027-05-02",
+  "fin": "2027-05-16",
+  "type": "Formation",
+  "type_en": "Training",
+  "titre": "Stage pratique",
+  "titre_en": "Practical internship",
   "lieu": "",
-  "desc": "Premiers ministères rendus, puis production régulière de sketches et de films.",
-  "desc_en": "First ministries delivered, then regular production of sketches and films."
+  "lieu_en": "",
+  "desc": "Chaque participant monte sa pièce avec son groupe cible et la présente devant le jury.",
+  "desc_en": "Each trainee stages a play with a target group and performs it before the jury."
+ },
+ {
+  "date": "2027-05-11",
+  "fin": "2027-05-18",
+  "type": "Formation",
+  "type_en": "Training",
+  "titre": "Session intensive",
+  "titre_en": "Intensive session",
+  "lieu": "",
+  "lieu_en": "",
+  "desc": "Pour ceux qui vivent hors de Bertoua.",
+  "desc_en": "For those living outside Bertoua."
+ },
+ {
+  "date": "2027-05-19",
+  "fin": "2027-05-22",
+  "type": "Formation",
+  "type_en": "Training",
+  "titre": "ECSD : session des évangélistes",
+  "titre_en": "SKSG: session for evangelists",
+  "lieu": "Ndoumbi-Bertoua",
+  "lieu_en": "Ndoumbi-Bertoua",
+  "desc": "École de la connaissance et du service de Dieu, pour tous ceux qui veulent évangéliser par les arts. Obligatoire pour les participants à la formation.",
+  "desc_en": "School of Knowing and Serving God, for all who want to evangelise through the arts. Compulsory for those taking the training."
+ },
+ {
+  "date": "2027-05-23",
+  "type": "Formation",
+  "type_en": "Training",
+  "titre": "Début du stage d’évangéliste",
+  "titre_en": "Evangelist internship begins",
+  "lieu": "",
+  "lieu_en": "",
+  "desc": "Juste après la session de l’ECSD.",
+  "desc_en": "Right after the SKSG session."
+ },
+ {
+  "date": "2027-05-31",
+  "type": "Formation",
+  "type_en": "Training",
+  "titre": "Remise des parchemins",
+  "titre_en": "Certificates awarded",
+  "lieu": "",
+  "lieu_en": "",
+  "desc": "Fin de la formation.",
+  "desc_en": "End of the training."
  }
 ]
